@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" preserveAspectRatio="xMaxYMax slice">
+<rect width="1200" height="600" fill="#dbe7f5"/>
+<path fill="#8aa6c8" d="M520 600V300h90v300zm110 0V180h110v420zm130 0V260h80v340zm250 0V210h100v390z"/>
+<g fill="#f4b400"><rect x="790" y="360" width="300" height="190" rx="18"/></g>
+<path d="M880 360v-40h120v40" fill="none" stroke="#f4b400" stroke-width="22"/>
+<path d="M790 440h300" stroke="#0b2545" stroke-width="10"/>
+</svg>
