@@ -1,0 +1,20 @@
+/* Theme: navy, white and light grey */
+:root { --navy:#0b2545; --grey:#f2f4f7; --accent:#f4b400; }
+body { background:var(--grey); font-family:"Segoe UI",system-ui,sans-serif; color:#1f2937; }
+h1, h2, h3 { color:var(--navy); }
+.bg-navy { background:var(--navy); }
+.navbar .nav-link.active { color:var(--accent); }
+footer a { color:#fff; display:inline-block; }
+
+/* Hero with career background image */
+.hero { padding:7rem 0; background:linear-gradient(90deg,rgba(11,37,69,.95),rgba(11,37,69,.55)), url("../assets/images/hero.svg") right bottom/cover; }
+.hero h1 { color:#fff; }
+
+/* Buttons, icons and cards */
+.btn-navy { background:var(--navy); color:#fff; }
+.btn-navy:hover, .btn-navy:focus-visible { background:#1b4b82; color:#fff; }
+.icon { font-size:2.2rem; color:#1b4b82; }
+.job { transition:transform .2s; }
+.job:hover { transform:translateY(-5px); }
+
+@media (max-width:576px) { .hero { padding:4rem 0; text-align:center; } }
